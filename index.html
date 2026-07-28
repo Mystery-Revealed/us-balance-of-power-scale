@@ -427,8 +427,8 @@ footer .sep{ opacity:.5; margin:0 .45rem; }
   </div>
   <div class="topbar-tools">
     <div class="counter">Cards opened <b id="cardCount">0</b><span aria-hidden="true">/12</span><span class="sr-only"> of 12</span></div>
-    <button class="tool-btn" id="soundBtn" type="button" aria-pressed="true">
-      <span id="soundIcon" aria-hidden="true">🔊</span><span id="soundLabel">Sound on</span>
+    <button class="tool-btn" id="soundBtn" type="button" aria-pressed="false">
+      <span id="soundIcon" aria-hidden="true">🔇</span><span id="soundLabel">Sound off</span>
     </button>
     <button class="tool-btn" id="resetBtn" type="button">↺ Start Over</button>
   </div>
@@ -1000,7 +1000,7 @@ const S = {
   bobF:0, bobFv:0, bobS:0, bobSv:0,
   brokenL:0, brokenLv:0, brokenR:0, brokenRv:0,
   brokenSettled:false,
-  sound:true,
+  sound:false,
   lastOpener:null
 };
 const TOTAL_CARDS = 12;   // 8 tokens + 4 rail cards
