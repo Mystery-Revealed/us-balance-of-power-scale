@@ -1,0 +1,369 @@
+{
+  "app": {
+    "title": "The Balance of Power Scale",
+    "subtitle": "Can Congress keep free states and slave states perfectly even? Watch it try.",
+    "intro": "Add each state to the scale in order and watch it tilt. When the scale tips too far, open a compromise to re-level it. Keep going until the scale can't take any more.",
+    "footer": "Made for 8th Grade U.S. History · TEKS 8.7E, 8.21C, 8.1A, 8.29B"
+  },
+  "openingCard": {
+    "id": "firebell",
+    "eyebrow": "1819",
+    "headline": "The Alarm Goes Off",
+    "facts": [
+      "In 1819, the Senate was perfectly balanced — 11 free states and 11 slave states.",
+      "Then Missouri asked to join the Union as a slave state.",
+      "Old Thomas Jefferson wrote that the news woke him “like a fire bell in the night.”",
+      "He said it filled him with terror."
+    ],
+    "hook": "The “Era of Good Feelings” ended over one new state.",
+    "plainWords": [
+      { "term": "slave state", "meaning": "a state where slavery — the ownership of human beings — was legal" },
+      { "term": "Era of Good Feelings", "meaning": "a nickname for the calm, united years after the War of 1812" }
+    ],
+    "alt": "An elderly statesman reads a letter alone by candlelight at night, with dark sky outside the window."
+  },
+  "baseline": {
+    "headline": "Eleven and Eleven",
+    "facts": [
+      "Every state gets 2 senators.",
+      "In 1819, 11 free states faced 11 slave states.",
+      "That made a perfect tie in the Senate.",
+      "Equal states meant equal power — and one new state could tip everything."
+    ],
+    "hook": "The peace of a whole country rested on a tie."
+  },
+  "tokens": [
+    {
+      "id": "baseline1819",
+      "label": "1819: Eleven & Eleven",
+      "year": 1819,
+      "pan": "none",
+      "weight": 0,
+      "headline": "Eleven Free, Eleven Slave",
+      "facts": [
+        "Every state gets 2 senators, big or small.",
+        "In 1819, the Senate held 11 free states and 11 slave states.",
+        "Neither side could outvote the other."
+      ],
+      "hook": "One new state tips everything.",
+      "plainWords": [
+        { "term": "free state", "meaning": "a state where slavery was against the law" },
+        { "term": "slave state", "meaning": "a state where slavery — the ownership of human beings — was legal" }
+      ]
+    },
+    {
+      "id": "missouri",
+      "label": "Missouri",
+      "year": 1821,
+      "pan": "slave",
+      "weight": 1,
+      "headline": "The Whole Fight Starts Here",
+      "facts": [
+        "Missouri asked to join as a slave state.",
+        "At the same time, the 1820 Census showed the North pulling away.",
+        "Maine alone had about 300,000 free residents. All of Missouri held about 66,000 people."
+      ],
+      "hook": "That gap was the South's real fear — the fear driving the next 40 years.",
+      "plainWords": [
+        { "term": "census", "meaning": "the official count of everyone living in the country, taken every ten years" },
+        { "term": "resident", "meaning": "a person who lives in a place" }
+      ]
+    },
+    {
+      "id": "maine",
+      "label": "Maine",
+      "year": 1820,
+      "pan": "free",
+      "weight": 1,
+      "headline": "The Counterweight That Saved the Deal",
+      "facts": [
+        "Maine used to be part of Massachusetts.",
+        "In 1820 it was carved off and admitted as its own free state.",
+        "One free state to match one slave state — the tie held at 12 and 12."
+      ],
+      "hook": "Maine was the counterweight that made the whole deal work.",
+      "plainWords": [
+        { "term": "counterweight", "meaning": "a weight added to one side to balance the other side" },
+        { "term": "carved off", "meaning": "split away from a bigger state" },
+        { "term": "admitted", "meaning": "officially let in as a state" }
+      ]
+    },
+    {
+      "id": "arkansas",
+      "label": "Arkansas",
+      "year": 1836,
+      "pan": "slave",
+      "weight": 1,
+      "headline": "One Slave State First...",
+      "facts": [
+        "In 1836, Arkansas joined the Union as a slave state.",
+        "By now Congress had a habit: admit states in pairs.",
+        "One slave state first..."
+      ],
+      "hook": "Everyone knew what had to come next.",
+      "plainWords": [
+        { "term": "admit", "meaning": "to officially let a territory in as a state" }
+      ]
+    },
+    {
+      "id": "michigan",
+      "label": "Michigan",
+      "year": 1837,
+      "pan": "free",
+      "weight": 1,
+      "headline": "...Then One Free State",
+      "facts": [
+        "One year later, Michigan joined as a free state.",
+        "The count was even again: 13 free, 13 slave.",
+        "The scale holds."
+      ],
+      "hook": "As long as states came in pairs, the peace held too.",
+      "plainWords": []
+    },
+    {
+      "id": "floridatexas",
+      "label": "Florida & Texas",
+      "year": 1845,
+      "pan": "slave",
+      "weight": 2,
+      "headline": "Two Slave States in One Year",
+      "facts": [
+        "In 1845, Florida and Texas both joined as slave states.",
+        "Texas had been asking to join for years.",
+        "Congress had delayed Texas annexation because it would add slave-state weight."
+      ],
+      "hook": "The South's pan drops hard. Now the North owes the scale two counterweights.",
+      "plainWords": [
+        { "term": "annexation", "meaning": "adding new land to a country" }
+      ]
+    },
+    {
+      "id": "iowawisconsin",
+      "label": "Iowa & Wisconsin",
+      "year": 1848,
+      "pan": "free",
+      "weight": 2,
+      "headline": "Two Counterweights for the North",
+      "facts": [
+        "Iowa joined as a free state in 1846.",
+        "Wisconsin followed in 1848.",
+        "Balance again: 15 free states, 15 slave states."
+      ],
+      "hook": "The old trick works one last time. Enjoy the level beam while it lasts.",
+      "plainWords": [
+        { "term": "counterweight", "meaning": "a weight added to one side to balance the other side" }
+      ]
+    },
+    {
+      "id": "california",
+      "label": "California",
+      "year": 1850,
+      "pan": "free",
+      "weight": 1,
+      "headline": "Gold Breaks the Pattern",
+      "facts": [
+        "In 1848, gold was found in California.",
+        "People rushed in so fast that California skipped the territory stage.",
+        "In 1850 it asked to join — as a free state.",
+        "There was no slave-state partner anywhere in sight."
+      ],
+      "hook": "For the first time in 30 years, the pan lurches — and nothing is ready to catch it.",
+      "plainWords": [
+        { "term": "territory", "meaning": "U.S. land that is not a state yet" },
+        { "term": "lurches", "meaning": "tips suddenly to one side" }
+      ]
+    }
+  ],
+  "compromises": [
+    {
+      "id": "mo1820",
+      "label": "Missouri Compromise",
+      "year": 1820,
+      "headline": "Clay's Three-Part Deal",
+      "facts": [
+        "Henry Clay brokered a deal with three parts.",
+        "Part 1: Missouri enters the Union as a slave state.",
+        "Part 2: Maine enters the Union as a free state.",
+        "Part 3: A line at 36°30′ splits the rest of the Louisiana Purchase. Slavery is allowed south of it and banned north of it."
+      ],
+      "effect": "The scale re-levels and holds steady for 30 years.",
+      "hook": "Three parts, one deal — and 30 years of uneasy quiet.",
+      "plainWords": [
+        { "term": "compromise", "meaning": "a deal where each side gives up something to end a fight" },
+        { "term": "brokered", "meaning": "worked out a deal between two sides" },
+        { "term": "Louisiana Purchase", "meaning": "the huge stretch of western land the U.S. bought from France in 1803" }
+      ],
+      "alt": "A senator stands and speaks in the old Senate chamber while other senators lean in to listen."
+    },
+    {
+      "id": "c1850",
+      "label": "Compromise of 1850",
+      "year": 1850,
+      "headline": "Five Laws, One Last Deal",
+      "facts": [
+        "Old Henry Clay tried one last deal — a giant “omnibus” bill holding every part at once.",
+        "The omnibus failed.",
+        "So Stephen A. Douglas broke it into five separate laws and passed them one at a time.",
+        "California enters the Union as a free state.",
+        "Utah and New Mexico will vote on slavery for themselves.",
+        "The North pays a terrible price: a harsh new Fugitive Slave Act.",
+        "It forced people in free states to help capture people who had escaped slavery. It denied them a trial by jury."
+      ],
+      "effect": "The scale levels one more time — but both pans are shaking now.",
+      "hook": "Douglas saved the deal by cutting it into pieces. Remember his name — he isn't finished with this scale.",
+      "plainWords": [
+        { "term": "omnibus", "meaning": "one giant bill that packs many laws together" },
+        { "term": "fugitive", "meaning": "a person who has run away or escaped" },
+        { "term": "trial by jury", "meaning": "a court hearing where ordinary citizens decide the case" }
+      ],
+      "alt": "Five separate stacks of papers wait on a Senate desk beside a quill and ink."
+    },
+    {
+      "id": "kn1854",
+      "label": "Kansas-Nebraska Act",
+      "year": 1854,
+      "headline": "The Deal That Broke the Scale",
+      "facts": [
+        "Stephen A. Douglas wanted a railroad across the whole country, starting from Chicago.",
+        "To win Southern votes, he proposed repealing the 36°30′ line.",
+        "Settlers in Kansas and Nebraska would vote on slavery themselves — he called it “popular sovereignty.”",
+        "The line that had kept the peace since 1820 vanished.",
+        "Angry Northerners burned effigies of Douglas in town after town."
+      ],
+      "effect": "The 36°30′ line burns away, and the scale cracks beyond repair.",
+      "hook": "Douglas joked he could ride from Washington to Chicago by the light of his own burning effigies.",
+      "plainWords": [
+        { "term": "repeal", "meaning": "to cancel a law" },
+        { "term": "popular sovereignty", "meaning": "letting the people who live in a place vote on the question themselves" },
+        { "term": "effigy", "meaning": "a stuffed dummy made to look like a real person, burned to protest them" }
+      ],
+      "alt": "The glowing line at 36°30′ burns away across a map of the western territories."
+    }
+  ],
+  "lineCard": {
+    "id": "line3630",
+    "label": "The 36°30′ Line",
+    "headline": "A Fence for the Future",
+    "facts": [
+      "In 1820, Congress drew a line across the map at 36 degrees, 30 minutes north.",
+      "South of the line, slavery was allowed in new territories.",
+      "North of the line, it was banned.",
+      "Every future territory already knew its answer before anyone moved in."
+    ],
+    "hook": "a fence for the future — every territory already knew its answer before anyone moved in.",
+    "plainWords": [
+      { "term": "36°30′", "meaning": "map talk for 36 and a half degrees north — an east-west line across the map" },
+      { "term": "territory", "meaning": "U.S. land that is not a state yet" }
+    ]
+  },
+  "closingCard": {
+    "id": "bleedingkansas",
+    "eyebrow": "1854–1856",
+    "headline": "Bleeding Kansas",
+    "facts": [
+      "With the line gone, both sides raced to fill Kansas with voters.",
+      "Pro-slavery “Border Ruffians” crossed over from Missouri to vote illegally.",
+      "Abolitionists shipped rifles to anti-slavery settlers in crates labeled “Bibles.” People called them “Beecher's Bibles.”",
+      "Kansas bled. The Whig Party died, and the Republican Party was born.",
+      "No compromise ever fixed the scale again."
+    ],
+    "hook": "Kansas was the first place the argument turned into open fighting. It would not be the last.",
+    "lastLine": "The scale was never weighing land. It was weighing whether slavery — the ownership of human beings — would grow.",
+    "plainWords": [
+      { "term": "abolitionist", "meaning": "a person who fought to end slavery" },
+      { "term": "ruffian", "meaning": "a rough, violent troublemaker" }
+    ],
+    "alt": "A wide Kansas prairie under a dark gathering storm, with two distant wagon trains approaching from opposite horizons."
+  },
+  "challenge": {
+    "title": "Keep It Level",
+    "intro": "Six quick questions about the scale. Nothing is graded or saved — this is just you and the history.",
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Missouri wants in as a slave state. What re-levels the scale?",
+        "type": "choice",
+        "options": [
+          "Admit Maine as a free state",
+          "Give Missouri only one senator",
+          "Ban slavery in Missouri"
+        ],
+        "correctIndex": 0,
+        "correctFeedback": "Right — Maine was carved off Massachusetts and admitted free. One new free state matched one new slave state, and the tie held.",
+        "wrongFeedback": "Not quite. Every state gets 2 senators no matter what. The real fix was admitting Maine as a free state."
+      },
+      {
+        "id": "q2",
+        "prompt": "Why did the number of free and slave states matter so much?",
+        "type": "choice",
+        "options": [
+          "Every state gets 2 senators, so equal states meant equal Senate power",
+          "Bigger states got more senators",
+          "The president was chosen by the states"
+        ],
+        "correctIndex": 0,
+        "correctFeedback": "Exactly. Big or small, every state sends 2 senators. As long as the sides stayed even, neither could outvote the other.",
+        "wrongFeedback": "Remember: every state gets 2 senators, big or small. So one new state could hand one side control of the Senate."
+      },
+      {
+        "id": "q3",
+        "prompt": "What did the 36°30′ line actually decide?",
+        "type": "choice",
+        "options": [
+          "Where slavery could spread in new territories",
+          "Where the new railroad would run",
+          "Which side got California"
+        ],
+        "correctIndex": 0,
+        "correctFeedback": "Yes. South of the line, slavery was allowed in new territories; north of it, banned. Every territory knew its answer in advance.",
+        "wrongFeedback": "The line was about slavery's future. South of 36°30′, slavery could spread into new territories; north of it, it could not."
+      },
+      {
+        "id": "q4",
+        "prompt": "What did the new Fugitive Slave Act of 1850 do?",
+        "type": "choice",
+        "options": [
+          "Forced free-state citizens to help capture people who had escaped slavery",
+          "Freed anyone who reached a free state",
+          "Gave escaped people a jury trial"
+        ],
+        "correctIndex": 0,
+        "correctFeedback": "Yes — and it denied those people a trial by jury. Many Northerners saw slavery's cruelty up close for the first time.",
+        "wrongFeedback": "It did the opposite. The law forced free-state citizens to help capture people who had escaped slavery — with no jury trial."
+      },
+      {
+        "id": "q5",
+        "prompt": "Which deal erased the 36°30′ line?",
+        "type": "choice",
+        "options": [
+          "The Kansas-Nebraska Act",
+          "The Missouri Compromise",
+          "The Compromise of 1850"
+        ],
+        "correctIndex": 0,
+        "correctFeedback": "Right. In 1854, Douglas repealed the line so settlers could vote on slavery themselves. That crack you heard was the scale breaking.",
+        "wrongFeedback": "It was the Kansas-Nebraska Act of 1854. Douglas erased the line to win Southern votes for his railroad."
+      }
+    ],
+    "orderQuestion": {
+      "prompt": "Put these in order, earliest first.",
+      "items": [
+        { "id": "mo1820", "label": "Missouri Compromise", "year": 1820 },
+        { "id": "c1850", "label": "Compromise of 1850", "year": 1850 },
+        { "id": "kn1854", "label": "Kansas-Nebraska Act", "year": 1854 }
+      ],
+      "correctFeedback": "Perfect: 1820, 1850, 1854. Each deal bought less time than the one before — 30 years, then 4, then none.",
+      "wrongFeedback": "Close — the order is Missouri Compromise (1820), Compromise of 1850, then Kansas-Nebraska Act (1854). Each deal bought less time."
+    },
+    "completeMessage": "That's all six — nothing was saved, so replay any time. You can name all three deals, what each one did, and why the scale finally broke. Now you know what the scale was really weighing."
+  },
+  "ui": {
+    "addStateHint": "Tap the next state in the tray to drop it onto the scale.",
+    "lockedHint": "Locked until the scale tips. In history, the problem always came first — then Congress scrambled for a deal.",
+    "tippingWarning": "The scale is tipping! One side now has more Senate power. Congress needs a deal — fast.",
+    "brokenMessage": "The scale is broken, and no deal can fix it. Open the Bleeding Kansas card to see what happened next.",
+    "resetLabel": "Start Over",
+    "challengeLabel": "Try \"Keep It Level\"",
+    "cardsOpenedLabel": "Cards opened"
+  }
+}
