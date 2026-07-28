@@ -50,7 +50,10 @@ cross-validate against published square-mile figures for free (see `areaCheck` i
   (95°09′W) across Minnesota. The 1819 West Florida strip along the Gulf is excluded.
 - **The 1818 British (Convention of 1818) Cession is folded into `louisianaPurchase`**, as on the
   USGS map — whole modern North Dakota, South Dakota and western Minnesota are used, so the
-  Purchase runs to the 49th parallel.
+  Purchase runs to the 49th parallel. This is the entire reason `louisianaPurchase` reads +5.97%
+  against the published 828,000 sq mi. The script measures the folded-in cession (the US part of
+  HUC2 region 09, the Hudson Bay drainage) at 47,024 sq mi; subtract it and the Purchase lands at
+  **830,367 sq mi, +0.29%** — which is the real accuracy of this polygon.
 - **Adams-Onís western boundary** is exact where it is still a modern line (the Sabine and the Red
   are state borders, so they come free with the state polygons), and is built from real geodata
   west of there: 100°W north to the Arkansas River, the Natural Earth Arkansas River centreline up
@@ -64,6 +67,14 @@ cross-validate against published square-mile figures for free (see `areaCheck` i
 - **`kansasTerritory`** follows the statute *including the notch*: between 37°N and 38°N it stops
   at 103°W, the east boundary of New Mexico Territory, and only between 38°N and 40°N does it run
   west to the Continental Divide.
+  **⚑ Flagged for override.** The statutory shape measures 117,169 sq mi; the un-notched
+  37–40°N band measures 132,176. The commonly quoted 126,000 sq mi matches *neither*, so it
+  cannot arbitrate, and the statute was allowed to win. If the teaching goal is better served by a
+  clean rectangle, delete the two `EAST_OF_103` terms in `gen-map.mjs` and the notch disappears.
+- **Great Divide Basin.** Around this closed basin in southern Wyoming the Continental Divide
+  splits into two branches enclosing land that drains to neither ocean. The USGS assigns the basin
+  to region 14, so the Divide is effectively drawn along its **eastern** rim and the basin falls
+  outside Nebraska Territory — the usual cartographic convention, and a few pixels at this scale.
 - **`nebraskaTerritory`**'s eastern boundary is the Natural Earth Missouri River centreline from
   40°N up to the mouth of the White Earth River, which was the western boundary of Minnesota
   Territory. Eastern Dakota is therefore excluded, as on standard 1854 maps.
@@ -75,6 +86,41 @@ cross-validate against published square-mile figures for free (see `areaCheck` i
   that clip at the shoreline, so its area falls short of the Census 3,119,885 sq mi *total-area*
   figure, which counts the U.S. share of the Great Lakes and coastal waters. The same shoreline
   clipping explains the −3% on `us1820East`.
+
+## Verification
+
+Every check below is an assertion inside `gen-map.mjs`; a bad run exits non-zero rather than
+emitting a wrong map. Current results:
+
+| check | result |
+|---|---|
+| `line3630` lies on the Missouri/Arkansas state border | **max 0.035 px**, mean 0.024 px, over 226 sampled points from −94.619° to −90.151° |
+| the line spans the Purchase | −100.000°W (Adams-Onís) to −89.542°W (Mississippi), and bows **2.07 px** |
+| `lpNorthOfLine ∪ lpSouthOfLine == louisianaPurchase` | overlap **0**, gap **0**, spill **0**, coverage **100.000000%** |
+| Kansas + Nebraska Territories north of 36°30′ | **100%** and **100%** |
+| every path non-empty, starts with `M`, no `NaN` | pass (`line3630` open, the other eight closed) |
+| every label point inside its own polygon | pass (5/5) |
+| `contextLand` between Census land and total area | 3,012,942 — between 2,959,064 and 3,119,885 |
+
+Areas (equal-area projection, so px² is proportional to real area):
+
+| region | computed sq mi | published | error |
+|---|---|---|---|
+| `contextLand` | 3,012,942 | 3,119,885 | −3.43% (shoreline clipping) |
+| `us1820East` | 838,525 | 864,746 | −3.03% (shoreline clipping) |
+| `louisianaPurchase` | 877,391 | 828,000 | +5.97% → **+0.29%** less the 1818 cession |
+| `missouri` | 69,652 | 69,707 | **−0.08%** |
+| `kansasTerritory` | 117,169 | 126,000 | −7.01% (see the notch note above) |
+| `nebraskaTerritory` | 348,523 | — | — |
+| `lpNorthOfLine` / `lpSouthOfLine` | 721,453 / 155,938 | — | sums exactly to the Purchase |
+
+Kansas and Nebraska Territories overlap by 17.4 sq mi (0.015% of Kansas) along their shared 40°N
+edge, where the statutory parallel meets the surveyed TIGER state line — about 0.04 miles wide,
+well under half a pixel. 142 sub-pixel islands totalling 540 sq mi are dropped so the app never
+renders invisible specks.
+
+The generator is deterministic: run from two different working directories it produced
+byte-identical `paths`, `labelPoints` and `projection`.
 
 ## Complementary booleans
 
