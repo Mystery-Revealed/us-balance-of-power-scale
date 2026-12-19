@@ -52,24 +52,6 @@
       ]
     },
     {
-      "id": "missouri",
-      "label": "Missouri",
-      "year": 1821,
-      "pan": "slave",
-      "weight": 1,
-      "headline": "The Whole Fight Starts Here",
-      "facts": [
-        "Missouri asked to join as a slave state.",
-        "At the same time, the 1820 Census showed the North pulling away.",
-        "Maine alone had about 300,000 free residents. All of Missouri held about 66,000 people."
-      ],
-      "hook": "That gap was the South's real fear — the fear driving the next 40 years.",
-      "plainWords": [
-        { "term": "census", "meaning": "the official count of everyone living in the country, taken every ten years" },
-        { "term": "resident", "meaning": "a person who lives in a place" }
-      ]
-    },
-    {
       "id": "maine",
       "label": "Maine",
       "year": 1820,
@@ -86,6 +68,24 @@
         { "term": "counterweight", "meaning": "a weight added to one side to balance the other side" },
         { "term": "carved off", "meaning": "split away from a bigger state" },
         { "term": "admitted", "meaning": "officially let in as a state" }
+      ]
+    },
+    {
+      "id": "missouri",
+      "label": "Missouri",
+      "year": 1821,
+      "pan": "slave",
+      "weight": 1,
+      "headline": "The Whole Fight Starts Here",
+      "facts": [
+        "Missouri asked to join as a slave state.",
+        "At the same time, the 1820 Census showed the North pulling away.",
+        "Maine alone had about 300,000 free residents. All of Missouri held about 66,000 people."
+      ],
+      "hook": "That gap was the South's real fear — the fear driving the next 40 years.",
+      "plainWords": [
+        { "term": "census", "meaning": "the official count of everyone living in the country, taken every ten years" },
+        { "term": "resident", "meaning": "a person who lives in a place" }
       ]
     },
     {
